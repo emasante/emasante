@@ -46,4 +46,10 @@ These are planned portfolio areas; projects will be added as they are developed 
 
 ---
 
+## Connect with MTech
+
+<p align="left">
+  <a href="https://profile.hackthebox.com/profile/01a2af50-becc-7e49-acae-06994ec22dbe"><img src="assets/mtech-connect-htb.svg" alt="Hack The Box — MTechLabs: cybersecurity labs, security learning and technical development. View profile." width="900" /></a>
+</p>
+
 Thanks for visiting my profile. This portfolio will evolve as I complete new projects and develop my technical capabilities.
