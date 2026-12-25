@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="title desc">
+  <title id="title">MTech</title>
+  <desc id="desc">Olive green and ivory MTech wordmark. Learn. Build. Secure. Innovate.</desc>
+  <rect x="1" y="1" width="898" height="208" rx="18" fill="#10151a" stroke="#35423a" stroke-width="2"/>
+  <path d="M1 19Q1 1 19 1H881Q899 1 899 19V25H1Z" fill="#a2b86c" opacity=".9"/>
+  <g fill="none" stroke="#a2b86c" stroke-width="1.5" opacity=".22">
+    <path d="M25 155H95L135 115H210M25 178H110L151 137H210M690 72H746L786 112H875M690 96H730L775 141H875"/>
+    <circle cx="210" cy="115" r="4"/><circle cx="210" cy="137" r="4"/><circle cx="690" cy="72" r="4"/><circle cx="690" cy="96" r="4"/>
+  </g>
+  <text x="450" y="119" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-3"><tspan fill="#a2b86c">M</tspan><tspan fill="#f0f1ed">Tech</tspan></text>
+  <text x="450" y="157" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="17" letter-spacing="1.2" fill="#c8d2be">Learn. Build. Secure. Innovate.</text>
+  <rect x="390" y="180" width="120" height="3" rx="1.5" fill="#a2b86c"/>
+</svg>
