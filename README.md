@@ -1,22 +1,37 @@
+<p align="center">
+  <img src="assets/mtech-banner.svg" alt="MTech — Learn. Build. Secure. Innovate." width="900" />
+</p>
+
 # Bridging Business, Intelligence & Technology
 
-**Internal Audit & Risk Management | Network Administration | AI, Automation & Data Analytics**
+**Internal Audit & Risk Management · Network Administration · AI, Automation & Data Analytics**
 
-Welcome to MTech. I bring a background in accounting, internal auditing, risk management, compliance and information technology to practical technology projects. My focus is building reliable, secure and useful solutions that connect business problems with technology.
+I'm Manuel, a multidisciplinary professional with a background in accounting, internal auditing, risk management, compliance and information technology. My focus is developing reliable, secure and practical technology solutions that address real-world business challenges.
+
+---
 
 ## Areas of focus
 
-| Area | Interests and applications |
-| --- | --- |
-| **Artificial Intelligence** | Prompt engineering, LLM evaluation, AI agents and API integration |
-| **Internal Audit & Governance** | Risk assessment, internal controls, audit analytics and process improvement |
-| **Cybersecurity & Networking** | Network administration, defensive security, routing, switching and authorized lab exercises |
-| **Software Development** | Python programming, Git, JavaScript and workflow automation |
-| **Data Analytics** | SQL, Excel, Power BI and data-driven decision-making |
+- **🧠 Artificial Intelligence**  
+  Prompt engineering, LLM evaluation, AI agents and API integration.
+
+- **🛡️ Internal Audit & Governance**  
+  Risk assessment, internal controls, audit analytics and process improvement.
+
+- **🌐 Cybersecurity & Networking**  
+  Network administration, defensive security, routing, switching and authorized lab exercises.
+
+- **💻 Software Development**  
+  Python, Git, JavaScript and workflow automation.
+
+- **📊 Data Analytics**  
+  SQL, Excel, Power BI and data-driven decision-making.
 
 ## Tools & technologies
 
-`Python` · `SQL` · `Excel` · `Power BI` · `Git` · `GitHub` · `Cisco Packet Tracer`
+<p align="left">
+  <img src="assets/mtech-tech-stack.svg" alt="Python · SQL · JavaScript · Excel · Power BI · Git · GitHub · Cisco Packet Tracer" width="740" />
+</p>
 
 ## Currently developing
 
