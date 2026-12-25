@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="281" viewBox="0 0 900 281" role="img" aria-labelledby="title description">
+<title id="title">Working principles</title><desc id="description">Evidence &amp; Reproducibility: Evidence-based reasoning and reproducible results. Security &amp; Privacy: Security, privacy and responsible use of technology. Continuous Improvement: Clear documentation, continuous learning and practical problem-solving.</desc>
+<rect x="1" y="1" width="898" height="279" rx="16" fill="#10151a" stroke="#35423a" stroke-width="2"/>
+<g><rect x="18" y="18" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 33)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="6" y="4" width="20" height="24" rx="3"/><path d="m10 12 3 3 8-8m-10 14h10"/></g>
+<text x="99" y="41" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">Evidence &amp; Reproducibility</text>
+<text x="99" y="65" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Evidence-based reasoning and reproducible results.</text>
+<path d="M99 93H878" stroke="#2b3631" stroke-width="1"/></g>
+<g><rect x="18" y="105" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 120)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="6" y="13" width="20" height="16" rx="3"/><path d="M10 13V9a6 6 0 0 1 12 0v4m-6 7v3"/></g>
+<text x="99" y="128" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">Security &amp; Privacy</text>
+<text x="99" y="152" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Security, privacy and responsible use of technology.</text>
+<path d="M99 180H878" stroke="#2b3631" stroke-width="1"/></g>
+<g><rect x="18" y="192" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 207)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M26 12A11 11 0 0 0 7 8L3 12m0-7v7h7m-4 8a11 11 0 0 0 19 4l4-4m0 7v-7h-7"/></g>
+<text x="99" y="215" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">Continuous Improvement</text>
+<text x="99" y="239" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Clear documentation, continuous learning and practical problem-solving.</text>
+</g>
+</svg>
