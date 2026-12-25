@@ -2,7 +2,7 @@
 
 **Internal Audit & Risk Management | Network Administration | AI, Automation & Data Analytics**
 
-Welcome to ManuelTech. I bring a background in accounting, internal auditing, risk management, compliance and information technology to practical technology projects. My focus is building reliable, secure and useful solutions that connect business problems with technology.
+Welcome to MTech. I bring a background in accounting, internal auditing, risk management, compliance and information technology to practical technology projects. My focus is building reliable, secure and useful solutions that connect business problems with technology.
 
 ## Areas of focus
 
