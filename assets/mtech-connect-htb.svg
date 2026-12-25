@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" role="img" aria-labelledby="title desc">
+<title id="title">Hack The Box — MTechLabs</title>
+<desc id="desc">Cybersecurity labs, security learning and technical development. Open my Hack The Box profile.</desc>
+<rect x="1" y="1" width="898" height="126" rx="16" fill="#10151a" stroke="#35423a" stroke-width="2"/>
+<rect x="18" y="31" width="66" height="66" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(34 47)" stroke="#a2b86c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M17 2 31 8v10c0 8-8 13-14 16C11 31 3 26 3 18V8Z"/><path d="m12 17 4 4 7-8"/></g>
+<text x="103" y="48" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f0f1ed">Hack The Box</text>
+<text x="103" y="75" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#a2b86c">@MTechLabs</text>
+<text x="103" y="102" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Cybersecurity labs, security learning and technical development.</text>
+<rect x="721" y="42" width="158" height="42" rx="9" fill="#222d25" stroke="#52653e"/>
+<text x="738" y="68" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#a2b86c">View profile</text>
+<path d="M849 57h10v10m0-10-12 12" fill="none" stroke="#a2b86c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
