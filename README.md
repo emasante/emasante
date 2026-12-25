@@ -24,26 +24,23 @@ I'm Manuel, a multidisciplinary professional with a background in accounting, in
 
 ## Currently developing
 
-- Applied AI and prompt engineering, including structured evaluation of model outputs.
-- Independent programming and practical automation skills.
-- Networking and cybersecurity knowledge through lab-based practice.
-- Methods for combining audit expertise with AI-assisted analysis and responsible automation.
+<p align="left">
+  <img src="assets/mtech-developing.svg" alt="Applied AI &amp; Prompt Engineering: Structured evaluation of model outputs and applied AI practice. Independent Programming: Practical programming and automation skills. Networking &amp; Cybersecurity: Developing technical knowledge through authorized lab-based practice. AI-Assisted Audit: Combining audit expertise with AI-assisted analysis and responsible automation." width="900" />
+</p>
 
 ## Portfolio roadmap
 
 These are planned portfolio areas; projects will be added as they are developed and validated.
 
-- **AI Studies:** learning notes, experiments, evaluations and practical AI projects.
-- **Audit Automation:** risk classification, control assessment and analytics using synthetic data.
-- **Python Projects:** programming exercises and useful automation scripts.
-- **Networking & Cybersecurity:** documented technical labs in authorized environments.
-- **Data Analytics:** reproducible analysis, dashboards and reporting projects.
+<p align="left">
+  <img src="assets/mtech-roadmap.svg" alt="AI Studies: Learning notes, experiments, evaluations and practical AI projects. Audit Automation: Risk classification, control assessment and analytics using synthetic data. Python Projects: Programming exercises and useful automation scripts. Networking &amp; Cybersecurity: Documented technical labs in authorized environments. Data Analytics: Reproducible analysis, dashboards and reporting projects." width="900" />
+</p>
 
 ## Working principles
 
-- Evidence-based reasoning and reproducible results.
-- Security, privacy and responsible use of technology.
-- Clear documentation, continuous learning and practical problem-solving.
+<p align="left">
+  <img src="assets/mtech-principles.svg" alt="Evidence &amp; Reproducibility: Evidence-based reasoning and reproducible results. Security &amp; Privacy: Security, privacy and responsible use of technology. Continuous Improvement: Clear documentation, continuous learning and practical problem-solving." width="900" />
+</p>
 
 > My goal is to build skills through hands-on practice and turn ideas into dependable, useful solutions.
 
