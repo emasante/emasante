@@ -1,4 +1,4 @@
-# Hello, I'm Manuel 👋
+# Bridging Business, Intelligence & Technology
 
 **Internal Audit & Risk Management | Network Administration | AI, Automation & Data Analytics**
 
