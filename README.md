@@ -12,20 +12,9 @@ I'm Manuel, a multidisciplinary professional with a background in accounting, in
 
 ## Areas of focus
 
-- **🧠 Artificial Intelligence**  
-  Prompt engineering, LLM evaluation, AI agents and API integration.
-
-- **🛡️ Internal Audit & Governance**  
-  Risk assessment, internal controls, audit analytics and process improvement.
-
-- **🌐 Cybersecurity & Networking**  
-  Network administration, defensive security, routing, switching and authorized lab exercises.
-
-- **💻 Software Development**  
-  Python, Git, JavaScript and workflow automation.
-
-- **📊 Data Analytics**  
-  SQL, Excel, Power BI and data-driven decision-making.
+<p align="left">
+  <img src="assets/mtech-focus.svg" alt="Artificial Intelligence: prompt engineering, LLM evaluation, AI agents and API integration. Internal Audit &amp; Governance: risk assessment, internal controls, audit analytics and process improvement. Cybersecurity &amp; Networking: network administration, defensive security, routing, switching and authorized lab exercises. Software Development: Python, Git, JavaScript and workflow automation. Data Analytics: SQL, Excel, Power BI and data-driven decision-making." width="900" />
+</p>
 
 ## Tools & technologies
 
