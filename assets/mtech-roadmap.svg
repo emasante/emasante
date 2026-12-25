@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="455" viewBox="0 0 900 455" role="img" aria-labelledby="title description">
+<title id="title">Portfolio roadmap</title><desc id="description">AI Studies: Learning notes, experiments, evaluations and practical AI projects. Audit Automation: Risk classification, control assessment and analytics using synthetic data. Python Projects: Programming exercises and useful automation scripts. Networking &amp; Cybersecurity: Documented technical labs in authorized environments. Data Analytics: Reproducible analysis, dashboards and reporting projects.</desc>
+<rect x="1" y="1" width="898" height="453" rx="16" fill="#10151a" stroke="#35423a" stroke-width="2"/>
+<g><rect x="18" y="18" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 33)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 8C12 4 6 4 3 6v21c5-2 10-1 13 2 3-3 8-4 13-2V6c-3-2-9-2-13 2Zm0 0v21"/></g>
+<text x="99" y="41" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">AI Studies</text>
+<text x="99" y="65" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Learning notes, experiments, evaluations and practical AI projects.</text>
+<path d="M99 93H878" stroke="#2b3631" stroke-width="1"/></g>
+<g><rect x="18" y="105" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 120)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 3 28 8v9c0 6-5 10-12 13C9 27 4 23 4 17V8l12-5Z"/><path d="m10 16 4 4 8-8"/></g>
+<text x="99" y="128" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">Audit Automation</text>
+<text x="99" y="152" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Risk classification, control assessment and analytics using synthetic data.</text>
+<path d="M99 180H878" stroke="#2b3631" stroke-width="1"/></g>
+<g><rect x="18" y="192" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 207)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m11 7-8 9 8 9m10-18 8 9-8 9m-3-21-4 24"/></g>
+<text x="99" y="215" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">Python Projects</text>
+<text x="99" y="239" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Programming exercises and useful automation scripts.</text>
+<path d="M99 267H878" stroke="#2b3631" stroke-width="1"/></g>
+<g><rect x="18" y="279" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 294)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="11" y="3" width="10" height="8" rx="2"/><rect x="2" y="22" width="10" height="8" rx="2"/><rect x="20" y="22" width="10" height="8" rx="2"/><path d="M16 11v6M7 22v-5h18v5"/></g>
+<text x="99" y="302" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">Networking &amp; Cybersecurity</text>
+<text x="99" y="326" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Documented technical labs in authorized environments.</text>
+<path d="M99 354H878" stroke="#2b3631" stroke-width="1"/></g>
+<g><rect x="18" y="366" width="62" height="62" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(33 381)" stroke="#a2b86c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 3v26h25"/><rect x="9" y="17" width="4" height="7" rx="1"/><rect x="17" y="12" width="4" height="12" rx="1"/><rect x="25" y="5" width="4" height="19" rx="1"/></g>
+<text x="99" y="389" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#f0f1ed">Data Analytics</text>
+<text x="99" y="413" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Reproducible analysis, dashboards and reporting projects.</text>
+</g>
+</svg>
