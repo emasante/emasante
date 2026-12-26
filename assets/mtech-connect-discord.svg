@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" role="img" aria-labelledby="title desc">
+<title id="title">Discord — MTech</title>
+<desc id="desc">Find MTech on Discord by the username manuel_09244 for technical discussions, networking and collaboration.</desc>
+<rect x="1" y="1" width="898" height="126" rx="16" fill="#10151a" stroke="#35423a" stroke-width="2"/>
+<rect x="18" y="31" width="66" height="66" rx="12" fill="#222d25" stroke="#344738"/>
+<g transform="translate(34 46)" stroke="#a2b86c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M6 5h24a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H15l-9 6v-6H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M10 13h17M10 20h12"/></g>
+<text x="103" y="48" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f0f1ed">Discord</text>
+<text x="103" y="75" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#a2b86c">manuel_09244</text>
+<text x="103" y="102" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#c9d1d9">Technical discussions, networking and collaboration.</text>
+<text x="877" y="58" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#a2b86c">Find me by username</text>
+<text x="877" y="80" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c9d1d9">Add Friend in Discord</text>
+</svg>
