@@ -52,4 +52,10 @@ These are planned portfolio areas; projects will be added as they are developed 
   <a href="https://profile.hackthebox.com/profile/01a2af50-becc-7e49-acae-06994ec22dbe"><img src="assets/mtech-connect-htb.svg" alt="Hack The Box — MTechLabs: cybersecurity labs, security learning and technical development. View profile." width="900" /></a>
 </p>
 
+<p align="left">
+  <img src="assets/mtech-connect-discord.svg" alt="Discord — MTech: technical discussions, networking and collaboration. Add Friend using username manuel_09244." width="900" />
+</p>
+
+Discord username: `manuel_09244`
+
 Thanks for visiting my profile. This portfolio will evolve as I complete new projects and develop my technical capabilities.
